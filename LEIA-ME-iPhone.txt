@@ -1,0 +1,16 @@
+HORIZONTE PARA IPHONE — VERSÃO WEB INSTALÁVEL
+
+Este pacote precisa ser publicado em um endereço HTTPS para abrir no iPhone.
+Depois, no iPhone 14:
+1. Abra o endereço pelo Safari.
+2. Toque em Compartilhar.
+3. Escolha "Adicionar à Tela de Início" e confirme.
+
+Os dados ficam armazenados neste navegador/aparelho. A instalação no iPhone
+é independente do app Android. Para trazer dados, use a função de restaurar
+backup dentro do Horizonte e selecione um arquivo .hzbackup.
+
+Lembretes automáticos do aparelho ainda não estão disponíveis nesta versão web.
+Os arquivos sqlite3.wasm e drift_worker.js devem ficar publicados junto com
+index.html na raiz do site. O servidor precisa entregar .wasm como
+Content-Type: application/wasm.
