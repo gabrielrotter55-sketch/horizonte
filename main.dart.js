@@ -33311,8 +33311,7 @@ this.b=b},
 Hw:function Hw(a,b){this.c=a
 this.a=b},
 Pa:function Pa(){var _=this
-_.d="Gabriel"
-_.e="Nat\xe1lia"
+_.e=_.d=""
 _.c=_.a=null},
 aSU:function aSU(a,b){this.a=a
 this.b=b},
@@ -121414,9 +121413,9 @@ r=t.p
 return A.dZ(o,A.e8(A.b([n,B.ll,m,B.bX,B.aQ0,new A.ha(B.acY,"Modo de exibi\xe7\xe3o",l,q.gaGU(),p),new A.ha(B.DF,"Perfil","Nome exibido no aplicativo: "+k,q.gath(),p),new A.ha(B.ads,"Parceiro","Nome usado nas metas conjuntas: "+j,q.gati(),p),B.hU,B.aQ1,new A.ha(B.wK,"Notifica\xe7\xf5es","Permiss\xf5es e lembretes de compromissos e metas.",new A.aT1(q,a),p),new A.ha(B.acL,"An\xe1lise financeira e limites","Resumo mensal, evolu\xe7\xe3o e limites por categoria.",new A.aT2(q,a),p),new A.ha(B.DG,"Proje\xe7\xe3o de saldo","Simule compromissos, faturas, metas, gastos e receitas at\xe9 uma data.",new A.aT3(q,a),p),new A.ha(B.wO,"Planejamento financeiro","Or\xe7amento mensal, data de recebimento e hor\xe1rio dos avisos.",new A.aT7(q,a),p),B.hU,B.aQ5,new A.ha(B.acM,"Backup e restaura\xe7\xe3o","Salve e recupere todos os dados do Horizonte.",q.gaoq(),p),B.hU,B.aQ6,new A.ha(B.wI,"Contas e compromissos","Mensais, anuais e espor\xe1dicos.",new A.aT8(q,a),p),new A.ha(B.mK,"Contas","Saldos iniciais, contas e transfer\xeancias.",new A.aT9(q,a),p),new A.ha(B.mM,"Cart\xf5es","Limites, fechamento e vencimento.",new A.aTa(q,a),p),new A.ha(B.hr,"Faturas","Consulte e pague faturas de cart\xe3o.",new A.aTb(q,a),p),new A.ha(B.mL,"Categorias","Receitas e despesas.",new A.aTc(q,a),p),new A.ha(B.ea,"Metas","Acompanhe objetivos e dep\xf3sitos.",new A.aTd(q,a),p),new A.ha(B.wN,"Investimentos","Carteira, institui\xe7\xf5es e cota\xe7\xe3o USD.",new A.aTe(q,a),p),new A.ha(B.wJ,"Patrim\xf4nio f\xedsico","Moto, carro, im\xf3vel e financiamentos.",new A.aT4(q,a),p),new A.ha(B.wG,"VR Flash e feriados","Saldo do benef\xedcio e dias sem expediente no c\xe1lculo.",new A.aT5(q,a),p),B.hU,B.aQ2,new A.ha(B.Dy,"Importar planilha","Traga seu hist\xf3rico financeiro do Excel.",new A.aT6(q,a),p),i,B.hU,B.aQ3,A.bW(new A.a3(B.ds,A.aE(A.b([A.b7(A.b([A.hZ(h,A.cX(B.DB,s==null?g.c:s,p,p)),B.fW,B.abL,A.r("V2.0",p,p,p,p,A.E(a).ok.as,p,p,p)],r),B.p,B.h,B.k,0),B.bp,B.aGd,B.X,A.r("Dados financeiros armazenados localmente no aparelho.",p,p,p,p,A.E(a).ok.Q,p,p,p)],r),B.D,B.h,B.k),p),p,p,p)],r),B.vP,p,p,!1),p,p,p)}}
 A.aSU.prototype={
 $0(){var s=this.a,r=this.b.a,q=A.b_(r.i(0,"horizonte_nome_usuario_v1"))
-s.d=q==null?"Gabriel":q
+s.d=q==null?"":q
 r=A.b_(r.i(0,"horizonte_nome_parceiro_v1"))
-s.e=r==null?"Nat\xe1lia":r},
+s.e=r==null?"":r},
 $S:0}
 A.aST.prototype={
 $1(a){return this.a},
